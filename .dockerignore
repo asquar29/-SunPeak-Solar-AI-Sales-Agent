@@ -1,0 +1,9 @@
+.git
+__pycache__
+*.db
+data/
+reports/
+.pytest_cache
+.env
+followup_sim.db
+report_demo.db
